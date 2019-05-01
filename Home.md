@@ -10,4 +10,4 @@ Decimals	18
 
 Voila! You are now ready to trade
 
-http://digitaldollarcoin.com/
+http://digitaldollarcoin.com/ (Also contain White Paper)
